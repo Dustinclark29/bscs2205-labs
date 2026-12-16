@@ -11,4 +11,4 @@
 - **How to run:** Open Lab2_Canteen_quiambao.ipynb in Google Colab and run all cells
 - **Finding:** Sandwich had the most total leftovers (48), and Friday had more waste than Monday (128 vs. 42).
 - **Limits:** The data covers only two days in one week, so the pattern may not hold for other weeks.
-- **AI use:** Claude, to explain the lab steps and provide notebook code and sample answers.
+- **AI use:** Claude, to explain the lab steps and sample answers.
